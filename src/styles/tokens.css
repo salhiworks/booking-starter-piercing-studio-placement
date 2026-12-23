@@ -1,0 +1,74 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* Page */
+  --lilac: #d3d0f1; /* the cloth in the ear photograph, so the picture has no edge */
+  --paper: #f1f1f6; /* pale, polished silver */
+  --raised: #ffffff;
+  --ink: #0d0c12;
+  --soft: #2c2a36; /* reading text */
+  --muted: #5a5767; /* small text: 4.5:1 or more on --lilac and --paper */
+  --line: #c9c8d6;
+  --steel: #8d8b9b;
+  --dark: #0d0c12;
+  --on-dark: #f1f1f6;
+  --on-dark-muted: #aba8bd;
+  --danger: #a3182b;
+
+  --accent: #5b34d6;
+  --on-accent: #ffffff;
+  --accent-ink: #5b34d6;
+  --accent-light: #a893ea;
+
+  /* Type: one family, thin when it is large, slanted for emphasis */
+  --font-display: 'Afacad Flux Variable', 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+  --font-text: var(--font-display);
+  --font-label: var(--font-text);
+  --thin: 260;
+
+  /* Shape and rhythm: square, or a full circle */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --round: 999px;
+  --gutter: clamp(1.25rem, 3.9vw, 4.5rem);
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+
+  /* The first screen. In the Live Demo a small bar floats at the foot of the window (.bdock). */
+  --screen: 100svh;
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--paper);
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: var(--muted);
+  --bk-line: var(--line);
+  --bk-line-strong: #7b7989; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: var(--raised);
+  --bk-wash: color-mix(in srgb, var(--accent) 8%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--accent-ink);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--lilac);
+  --bk-head-ink: var(--ink);
+  --bk-head-line: transparent;
+  --bk-summary-bg: var(--lilac);
+  --bk-summary-ink: var(--ink);
+  --bk-summary-muted: #4d4a5a;
+  --bk-summary-line: color-mix(in srgb, var(--ink) 18%, transparent);
+  --bk-veil: rgb(13 12 18 / 0.72);
+  --bk-radius: var(--radius);
+  --bk-radius-lg: var(--radius-lg);
+  --bk-day-radius: 50%;
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 380;
+  --bk-title-tracking: -0.015em;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-label);
+  --bk-label-weight: 500;
+  --bk-label-size: 0.875rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 38%; /* split layout: the brand pane's width */
+}
+:root:has(.bdock) { --screen: calc(100svh - 4.75rem); }

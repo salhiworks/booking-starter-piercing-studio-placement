@@ -1,0 +1,16 @@
+{
+  "photos": [
+    {"name": "ear", "master": "hero", "ratio": "2688:1520", "width": 2400, "widths": [960, 1400, 1800, 2400], "quality": 50},
+    {"name": "ear-phone", "master": "hero-phone", "ratio": "1340:1520", "width": 1170, "widths": [480, 780, 1170], "quality": 46},
+    {"name": "jewels", "master": "jewels", "ratio": "1:1", "width": 1200, "widths": [600, 900, 1200], "quality": 50},
+    {"name": "pieces", "master": "pieces", "ratio": "2688:1152", "width": 2000, "widths": [800, 1400, 2000], "quality": 52},
+    {"name": "nose", "master": "nose", "ratio": "1744:2336", "width": 1200, "widths": [480, 800, 1200], "quality": 48},
+    {"name": "ear-gold", "master": "ear-gold", "ratio": "4:5", "width": 1700, "widths": [560, 1000, 1700], "quality": 48},
+    {"name": "ear-silver", "master": "ear-silver", "ratio": "1744:2336", "width": 1300, "widths": [480, 800, 1300], "quality": 46},
+    {"name": "ear-one", "master": "ear-one", "ratio": "4:5", "width": 1000, "widths": [400, 700, 1000], "quality": 48},
+    {"name": "dot", "master": "dot", "ratio": "2048:1360", "width": 2000, "widths": [800, 1400, 2000], "quality": 50},
+    {"name": "tray", "master": "tray", "ratio": "4:5", "width": 1200, "widths": [480, 800, 1200], "quality": 50},
+    {"name": "mirror", "master": "mirror", "ratio": "2688:1520", "width": 2000, "widths": [800, 1400, 2000], "quality": 50},
+    {"name": "shop", "master": "shop", "ratio": "4:5", "width": 1400, "widths": [560, 900, 1400], "quality": 48}
+  ]
+}
